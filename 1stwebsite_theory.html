@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First-Order Differential Equations - Theory</title>
+
+    <!-- MathJax for equations -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+
+    <style>
+        /* General CSS */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background:#f9f9f9; color:#333; line-height:1.6; }
+
+        /* Header with logo and title */
+        header {
+            background: #003366;
+            color: white;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 60px;
+            margin-right: 20px;
+        }
+
+        .header-text h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+
+        .header-text p {
+            margin: 5px 0 0 0;
+            font-size: 1rem;
+            color: #f0f0f0;
+        }
+
+        /* Navigation */
+        nav {
+            background:#0055a5;
+            text-align:center;
+            padding:0.8rem;
+        }
+
+        nav a {
+            color:white;
+            margin:0 1rem;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        nav a:hover {
+            text-decoration:underline;
+        }
+
+        /* Main content */
+        main {
+            max-width:900px;
+            margin:2rem auto;
+            padding:1.5rem;
+            background:white;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2, h3 { color:#003366; margin-bottom:1rem; }
+        p, li { margin-bottom:1rem; }
+        ul { margin-left:1.5rem; }
+
+        /* Formula styling */
+        .formula { background:#f1f1f1; padding:10px; margin:1rem 0; border-left:4px solid #003366; font-family:'Courier New', monospace; }
+
+        /* Footer */
+        footer {
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:1rem;
+            margin-top:2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .logo img {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">
+        <img src="logo.jpg" alt="Website Logo">
+    </div>
+    <div class="header-text">
+        <h1>First-Order Differential Equations</h1>
+        <p>Theory Section</p>
+    </div>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <a href="1st_website.html">Home</a>
+    <a href="1stwebsite_theory.html">Theory</a>
+    <a href="1stwebsite_examples.html">Examples</a>
+    <a href="1stwebsite_contact.html">Contact</a>
+</nav>
+
+<!-- Main Content -->
+<main>
+    <h2>Theory</h2>
+
+    <h3>General Form</h3>
+    <p>A first-order differential equation of general type can be written as:</p>
+    <div class="formula">
+        \[
+        \frac{dy}{dx} = f(x)
+        \]
+    </div>
+    <p>Solution method: Integrate both sides:</p>
+    <div class="formula">
+        \[
+        y = \int f(x)\,dx + C
+        \]
+    </div>
+
+    <h3>Variable-Dependent Form</h3>
+    <div class="formula">
+        \[
+        \frac{dy}{dx} = f(y)
+        \]
+    </div>
+    <p>Separate variables:</p>
+    <div class="formula">
+        \[
+        \frac{1}{f(y)}\,dy = dx
+        \]
+    </div>
+
+    <h3>Product Form (x and y)</h3>
+    <div class="formula">
+        \[
+        \frac{dy}{dx} = f(x) \cdot f(y)
+        \]
+    </div>
+    <p>Separate variables:</p>
+    <div class="formula">
+        \[
+        \frac{1}{f(y)}\,dy = f(x)\,dx
+        \]
+    </div>
+
+    <h3>Applications in Engineering</h3>
+    <p>Example: Relationship between shear force and bending moment:</p>
+    <div class="formula">
+        \[
+        \frac{dM}{dx} = w x\]
+    </div>
+    <p>Integrate to find bending moment and apply boundary conditions to get the particular solution.</p>
+
+    <h3>Creep Analysis</h3>
+    <div class="formula">
+        \[
+        \frac{d\epsilon}{dt} = k \epsilon
+        \]
+    </div>
+    <p>Solution:</p>
+    <div class="formula">
+        \[
+        \epsilon(t) = \epsilon_0 e^{k t}
+        \]
+    </div>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 First-Order Differential Equations Project | All rights reserved.</p>
+</footer>
+
+</body>
+</html>
